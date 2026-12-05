@@ -1,0 +1,74 @@
+{
+  "expo": {
+    "name": "Aqua Origin",
+    "slug": "aqua-origin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "aquaorigin",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "in.aquaorigin.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Aqua Origin uses the camera to photograph ponds, harvests and evidence, and to scan product QR codes.",
+        "NSLocationWhenInUseUsageDescription": "Aqua Origin records the GPS location of ponds and field inspections.",
+        "NSPhotoLibraryUsageDescription": "Aqua Origin lets you attach existing photos as evidence."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "in.aquaorigin.app",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#208AEF",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Aqua Origin uses the camera to photograph ponds and harvests and to scan product QR codes."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Aqua Origin records the GPS location of ponds and field inspections."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Aqua Origin lets you attach existing photos as evidence.",
+          "cameraPermission": "Aqua Origin uses the camera to photograph ponds and harvests."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
